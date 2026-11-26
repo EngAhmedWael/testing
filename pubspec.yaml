@@ -1,0 +1,38 @@
+name: emtalek_home
+description: Real-estate home screen (Flutter, MVVM, responsive, RTL).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  equatable: ^2.0.7
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.0
+  flutter_localizations:
+    sdk: flutter
+  flutter_svg: ^2.5.1
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_native_splash: ^2.4.5
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/Images/
+
+flutter_native_splash:
+  color: "#488DFF"
+  image: assets/Images/ic_launcher.png
+
+  android: true
+  ios: true
+
+  android_12:
+    color: "#488DFF"
+    image: assets/Images/ic_launcher.png
